@@ -1,0 +1,41 @@
+# SCF input for VASP
+# Note that VASP uses the FIRST occurence of a keyword
+SYSTEM = SrLaFe23ZnO38  (P1) ~ Sr Fe12 O19 (COD #1_1_P1_2 (VASP)
+
+    PREC = Accurate
+   ENCUT = 500.000
+  IBRION = -1
+     NSW = 0
+    ISIF = 2
+  NELMIN = 2
+   EDIFF = 1.0e-07
+  EDIFFG = -0.01
+ VOSKOWN = 1
+  NBLOCK = 1
+  NWRITE = 1
+    NELM = 100
+    ALGO = Normal (blocked Davidson)
+   ISPIN = 2
+  MAGMOM = 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 5 2*0 -5 2*0 -5 2*0 -5 2*0 -5 2*0 -5 2*0 -5 2*0 -5 2*0 5 2*0 5 123*0
+    LDAU = .TRUE.
+LDAUTYPE = 2
+   LDAUL = 2 -1 -1 -1 -1
+   LDAUU = 5.3 0 0 0 0
+   LDAUJ = 0 0 0 0 0
+ LMAXMIX = 4
+  INIWAV = 1
+  ISTART = 0
+  ICHARG = 11
+   LWAVE = .FALSE.
+  LCHARG = .FALSE.
+ ADDGRID = .FALSE.
+  ISMEAR = -5
+   SIGMA = 0.05
+   LREAL = .FALSE.
+LSCALAPACK = .FALSE.
+RWIGS = 1.17 1.25 0.73 1.69 1.91
+    ISYM = -1
+  LORBIT = 11
+ LSORBIT = .TRUE.
+
+SAXIS = 1.000000  0.000000  0.000000
