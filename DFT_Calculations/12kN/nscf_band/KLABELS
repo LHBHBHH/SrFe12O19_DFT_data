@@ -1,0 +1,14 @@
+K-Label    Coordinate of high-symmetry k-point in band-structure plots 
+       GAMMA       0.000
+       C|C_2       0.707
+         Y_2       1.057
+       GAMMA       1.665
+         M_2       2.288
+       D|D_2       2.639
+           A       3.345
+   GAMMA|L_2       3.481
+       GAMMA       4.106
+         V_2       4.718
+ 
+ 
+* Tip: Please label each high symmetry point in KPOINTS (KPATH.in) file. Otherwise, they will be identified as 'XX' in KLABELS file
