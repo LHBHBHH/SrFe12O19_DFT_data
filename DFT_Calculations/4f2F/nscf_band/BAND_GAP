@@ -1,0 +1,15 @@
+ +-------------------------- Summary ----------------------------+
+            Spin Channel:     <UP>       <DOWN>      <TOTAL>
+           Band Gap (eV):    0.7336      0.8453      0.2407
+  Eigenvalue of VBM (eV):    6.4884      5.8838      6.4884
+  Eigenvalue of CBM (eV):    7.2220      6.7291      6.7291
+       Fermi Energy (eV):    6.6099      6.6099      6.6099
+   Highest-Occupied Band:       336       291         336
+  Lowest-Unoccupied Band:       337       292         292
+    Location of VBM (UP):    0.0000      0.0000      0.4737
+    Location of CBM (UP):    0.0000      0.0000      0.0000
+    Location of VBM (DW):    0.0000      0.0000      0.3158
+    Location of CBM (DW):    0.0000      0.0000      0.0000
+    Location of VBM (TO):    0.0000      0.0000      0.4737
+    Location of CBM (TO):    0.0000      0.0000      0.0000
+ +---------------------------------------------------------------+
